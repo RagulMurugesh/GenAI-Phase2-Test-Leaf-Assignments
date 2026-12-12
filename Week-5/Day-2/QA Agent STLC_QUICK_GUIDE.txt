@@ -1,0 +1,218 @@
+SOFTWARE TESTING & STLC QUICK GUIDE
+===================================
+
+1. INTRODUCTION
+Software Testing is the process of evaluating software to identify defects and ensure it meets business requirements.
+
+Objectives:
+- Find defects
+- Improve quality
+- Verify functionality
+- Reduce production issues
+
+===================================
+
+2. STLC (SOFTWARE TESTING LIFE CYCLE)
+
+Phase 1: Requirement Analysis
+- Analyze requirements
+- Identify testable scenarios
+- Create RTM
+
+Example:
+Requirement: User should login using Email and Password.
+
+Phase 2: Test Planning
+- Define scope
+- Estimate effort
+- Allocate resources
+- Prepare test strategy
+
+Phase 3: Test Case Development
+- Create test cases
+- Prepare test data
+- Review test cases
+
+Example Test Case:
+1. Enter valid email
+2. Enter valid password
+3. Click Login
+Expected Result:
+User navigates to Dashboard.
+
+Phase 4: Test Environment Setup
+- Configure servers
+- Configure database
+- Install application build
+
+Phase 5: Test Execution
+- Execute test cases
+- Capture results
+- Log defects
+- Retest fixes
+
+Phase 6: Test Closure
+- Prepare reports
+- Review metrics
+- Archive testing artifacts
+
+===================================
+
+3. LEVELS OF TESTING
+
+Unit Testing
+- Tests individual components
+
+Integration Testing
+- Tests interactions between modules
+
+System Testing
+- Tests complete application
+
+Acceptance Testing
+- Performed by business users
+
+===================================
+
+4. TYPES OF TESTING
+
+Functional Testing
+- Verifies business functionality
+
+Non-Functional Testing
+- Performance
+- Security
+- Usability
+- Compatibility
+
+Smoke Testing
+- Verifies major functionality
+
+Sanity Testing
+- Verifies recent changes
+
+Regression Testing
+- Ensures existing features still work
+
+Retesting
+- Verifies fixed defects
+
+Exploratory Testing
+- Testing without predefined scripts
+
+===================================
+
+5. DEFECT LIFE CYCLE
+
+New
+→ Assigned
+→ Open
+→ Fixed
+→ Retest
+→ Verified
+→ Closed
+
+Other Statuses:
+- Reopened
+- Deferred
+- Duplicate
+- Rejected
+
+===================================
+
+6. TESTING TECHNIQUES
+
+Black Box Testing
+- No code knowledge required
+
+White Box Testing
+- Tests internal code structure
+
+Grey Box Testing
+- Combination of Black and White Box
+
+===================================
+
+7. PERFORMANCE TESTING
+
+Load Testing
+- Expected user load
+
+Stress Testing
+- Beyond expected load
+
+Volume Testing
+- Large amounts of data
+
+Spike Testing
+- Sudden increase in users
+
+Endurance Testing
+- Long-duration execution
+
+===================================
+
+8. AUTOMATION TESTING
+
+Benefits:
+- Faster execution
+- Better coverage
+- Reusability
+
+Popular Tools:
+- Selenium
+- Playwright
+- Cypress
+- Appium
+- TestNG
+
+===================================
+
+9. IMPORTANT METRICS
+
+Test Coverage
+= Requirements Tested / Total Requirements
+
+Defect Density
+= Defects / Application Size
+
+Defect Leakage
+= Production Defects / Total Defects
+
+===================================
+
+10. QUICK INTERVIEW QUESTIONS
+
+1. What is STLC?
+2. What is RTM?
+3. Explain Defect Life Cycle.
+4. Regression vs Retesting?
+5. Smoke vs Sanity Testing?
+6. Severity vs Priority?
+7. What is Automation Testing?
+8. What are Testing Levels?
+9. What is Black Box Testing?
+10. What is Agile Testing?
+
+===================================
+
+STLC FLOW
+
+Requirement Analysis
+       ↓
+Test Planning
+       ↓
+Test Case Development
+       ↓
+Environment Setup
+       ↓
+Test Execution
+       ↓
+Defect Reporting
+       ↓
+Retesting
+       ↓
+Test Closure
+
+===================================
+END OF GUIDE
